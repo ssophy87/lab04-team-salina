@@ -5,7 +5,8 @@ namespace NavigationDemo
 {
     public partial class MainForm : Form
     {
-        private const string OpenText = "Открыть сведения";
+private const string OpenText = "Открыть сведения";
+
         private int _openCount = 0;
 
         public MainForm()
